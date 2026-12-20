@@ -45,11 +45,19 @@ I enjoy turning complex ideas into reliable, maintainable software systems.
 
 ---
 
-### 📌 Featured Project
+### 🌐 Selected Projects
 
-**[Agent — Local-First Agent Management Platform](https://github.com/bagheri135/Agent)**
+#### [Coin — FinTech Platform](https://sekeh-majid.ir)
 
-An independent, extensible platform focused on local-first agent management and automation.
+A financial technology platform focused on online coin trading services and related digital workflows.
+
+#### [MahdiLegal — LegalTech Platform](https://bagheri-mahdi.ir)
+
+A Persian-language legal knowledge platform focused on legal information, educational content, and practical legal resources.
+
+#### [Agent — Local-First Agent Management Platform](https://github.com/bagheri135/Agent)
+
+An independent, extensible project exploring a local-first foundation for managing agent-based systems. Currently in its initial foundation phase.
 
 ---
 
