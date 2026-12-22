@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="mehdi-bagheri-github-banner.png" alt="Mehdi Bagheri — GitHub Profile Banner" width="100%">
+</p>
+
 # Hi, I'm Mehdi Bagheri 👋
 
 ### Software Developer | Backend & Full-Stack Engineering
