@@ -61,7 +61,7 @@ A Persian-language legal knowledge platform focused on legal information, educat
 
 #### [Agent — Local-First Agent Management Platform](https://github.com/bagheri135/Agent)
 
-An independent, extensible project exploring a local-first foundation for managing agent-based systems. Currently in its initial foundation phase.
+An independent, local-first agent management platform. Phase 2 — Core Architecture & Domain Model — is in progress, with 7 of 9 Phase 2 tasks closed. Current work is documentation-focused; runtime feature implementation has not yet begun.
 
 ---
 
